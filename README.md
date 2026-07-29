@@ -14,7 +14,7 @@ This GitHub showcases my projects, coding practice, and journey as I grow into a
 
 ## 🌐 Socials:
 
-[![LinkedIn] (https://www.linkedin.com/in/puneeth-kumar-p-5258b933b?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+[![LinkedIn] [(https://www.linkedin.com/in/puneeth-kumar-p-5258b933b?utm_source=share_via&utm_content=profile&utm_medium=member_android)]
 
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/puneethkumar97)
 
